@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-FAIR — Fairness & Accuracy In Reporting — is a national progressive media watchdog organization dedicated to challenging corporate media bias, spin, and misinformation. It produces investigative journalism, hosts the CounterSpin radio program, and advocates for independent public broadcasting. FAIR works to promote transparency, media literacy, and accountability through research, public education, and legal action, supporting a diverse, non‑profit news ecosystem.
+FAIR is a national progressive media watchdog group that challenges corporate media bias, spin, and misinformation. It produces investigative journalism, hosts the CounterSpin radio program, and offers resources to help the public detect bias in news media. FAIR operates a website with news, analysis, and educational materials, and it engages in advocacy and public education on media issues.
 
-**Areas:** Media · Advocacy · Journalism · Nonprofit · Transparency
+**Areas:** Media · Advocacy · Journalism · Nonprofit · Education · Company
 
 ## FAIR on APIs.io
 
@@ -86,13 +86,13 @@ Authentication, trust centre, and vulnerability disclosure.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://fair.org)
+- [Website](https://fair.org/)
 - [Sign up](https://fair.org/signup/)
 - [Blog](https://fair.org/topic/blog/)
 
 ## API Evangelist rating
 
-**Kin Score 6.8** — minimal · rubric 0.30.0 · scored 2026-12-02
+**Kin Score 6.3** — minimal · rubric 0.30.0 · scored 2026-12-02
 
 | Facet | Score |
 |---|---|
@@ -134,7 +134,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 0.0** — Education & Research
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/fair/](https://apis.io/providers/fair/).
 
